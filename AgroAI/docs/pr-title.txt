@@ -1,0 +1,1 @@
+feat: add AgroAI smart contract for verified crop yield forecasting

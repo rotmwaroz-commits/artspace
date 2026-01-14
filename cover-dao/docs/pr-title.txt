@@ -1,0 +1,1 @@
+Add CoverDAO: pool-based decentralized insurance with DAO voting

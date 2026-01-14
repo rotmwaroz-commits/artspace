@@ -1,0 +1,1 @@
+feat(homechain): introduce blockchain housing registry contract with leases, payments, disputes, and admin controls

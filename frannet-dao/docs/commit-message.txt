@@ -1,0 +1,1 @@
+Implement FranNet DAO: single-contract Clarity system for micro-franchise creation, unit purchases, member governance (proposals/voting), and revenue-per-unit accounting with on-chain ledgered accruals. Adds README and docs.
